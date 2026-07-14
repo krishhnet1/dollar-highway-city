@@ -26,4 +26,3 @@ Install dependencies and run `pnpm dev`, then open the local address shown in th
 ## Originality and license
 
 This project is a clean-room implementation. It does not contain source code or assets from Highway Racer Pro. The code in this repository is available under the MIT License.
-
